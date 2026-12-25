@@ -63,6 +63,11 @@ Some Data Science Things
 - [Ciencia Aplicada](https://applied-science.com.ar/)
 
 
+## Otros idiomas
+
+- [Machine Learning Italiano](https://www.pok.polimi.it/course/view.php?id=53)
+- 
+
 ---
 
 Ayudas
